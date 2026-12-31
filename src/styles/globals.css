@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", "Noto Serif Sinhala", Georgia, serif;
+  --font-serif-editorial: "Cormorant Garamond", "Noto Serif Sinhala", Georgia, serif;
+  --font-sans-body: "Manrope", "Noto Sans Sinhala", system-ui, sans-serif;
+  --font-sinhala-serif: "Noto Serif Sinhala", serif;
+  --font-sinhala-sans: "Noto Sans Sinhala", sans-serif;
+
+  --color-royal-gold: #D4AF37;
+  --color-antique-gold: #B89445;
+  --color-deep-burgundy: #420D19;
+  --color-royal-maroon: #650F23;
+  --color-dark-charcoal: #101014;
+  --color-warm-ivory: #FFF8E7;
+  --color-sandstone: #D8C3A0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans-body);
+    background-color: #101014;
+    color: #FFF8E7;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-editorial {
+    font-family: var(--font-serif-editorial);
+  }
+}
+
+/* Custom architectural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101014;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.35);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.65);
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

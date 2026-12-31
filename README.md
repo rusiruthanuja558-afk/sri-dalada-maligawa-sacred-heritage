@@ -1,11 +1,34 @@
-<div align="center">
+# Sri Dalada Maligawa — Digital Heritage Experience
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An independent digital heritage exhibition dedicated to **Sri Dalada Maligawa (The Temple of the Sacred Tooth Relic)** in Kandy, Sri Lanka. Designed and developed by **RIXORA STUDIO**.
 
-  <h1>Built with AI Studio</h2>
+## Technology Stack
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- React 19 + TypeScript + Vite
+- Tailwind CSS v4
+- GSAP + ScrollTrigger
+- Framer Motion
+- WebP Photographic Archive (Wikimedia Commons Creative Commons Licensed)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+## Cloudflare Workers Deployment
+
+```bash
+npx wrangler deploy
+```
+
+## Attribution & Disclaimer
+
+This website is an independent digital heritage tribute created by RIXORA STUDIO. It is not an official website of Sri Dalada Maligawa or UNESCO. All photographs are authentic Creative Commons licensed works of Sri Dalada Maligawa and Kandy sourced from Wikimedia Commons and credited to their original photographers in the Image Credits section. Official visiting schedules and guidelines should always be verified via the official temple portal.

@@ -1,0 +1,6 @@
+{
+  "name": "Sri Dalada Maligawa",
+  "description": "Explore the history, sacred traditions, royal architecture, and cultural heritage of Sri Dalada Maligawa in Kandy through an immersive digital heritage experience by RIXORA STUDIO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
